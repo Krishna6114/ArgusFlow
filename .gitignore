@@ -1,0 +1,22 @@
+# Secrets / Environment
+.env
+backend/.env
+frontend/.env
+*.local
+
+# Python / Backend
+__pycache__/
+*.pyc
+.venv/
+venv/
+backend/chroma_data/
+
+# Node / Frontend
+node_modules/
+dist/
+dist-ssr/
+
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/
